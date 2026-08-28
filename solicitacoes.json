@@ -30,5 +30,13 @@
     "data": "2026-08-25",
     "mensagem": "Prezados, infelizmente preciso cancelar minha reserva para o próximo fim de semana por motivos pessoais. Gostaria de saber se há alguma taxa de cancelamento e como faço para receber o reembolso.",
     "urgencia": "media"
+  },
+  {
+    "id": 5,
+    "tipo": "reclamacao",
+    "cliente": "Lucas",
+    "data": "2026-08-27",
+    "mensagem": "Socorro, estou com um vazamento na pia da cozinha e está molhando o armário todo!",
+    "urgencia": "alta"
   }
 ]
