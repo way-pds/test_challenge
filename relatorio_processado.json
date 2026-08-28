@@ -1,0 +1,42 @@
+[
+  {
+    "id": 2,
+    "cliente": "Carlos Pereira",
+    "categoria": "reclamacao",
+    "urgencia": "alta",
+    "numero_diarias": 0,
+    "valor_total": null,
+    "prioritario": true,
+    "mensagem": "URGENTE! O chuveiro do quarto 12 está completamente quebrado e não sai água quente. Preciso que resolvam isso hoje, estou congelando aqui e já é a segunda vez que isso acontece!"
+  },
+  {
+    "id": 1,
+    "cliente": "Mariana Souza",
+    "categoria": "reserva",
+    "urgencia": "baixa",
+    "numero_diarias": 3,
+    "valor_total": 750,
+    "prioritario": false,
+    "mensagem": "Olá, gostaria de fazer uma reserva para 3 dias, de sexta a domingo, para duas pessoas. Qual a disponibilidade e o valor total?"
+  },
+  {
+    "id": 3,
+    "cliente": "Fernanda Lima",
+    "categoria": "duvida",
+    "urgencia": "media",
+    "numero_diarias": 0,
+    "valor_total": null,
+    "prioritario": false,
+    "mensagem": "Boa tarde! Poderia me esclarecer sobre o check-in? A que horas posso chegar e preciso levar algum documento? Também quero saber sobre as políticas de cancelamento caso eu precise desmarcar."
+  },
+  {
+    "id": 4,
+    "cliente": "João Batista",
+    "categoria": "cancelamento",
+    "urgencia": "media",
+    "numero_diarias": 0,
+    "valor_total": null,
+    "prioritario": false,
+    "mensagem": "Prezados, infelizmente preciso cancelar minha reserva para o próximo fim de semana por motivos pessoais. Gostaria de saber se há alguma taxa de cancelamento e como faço para receber o reembolso."
+  }
+]
